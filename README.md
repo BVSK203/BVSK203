@@ -1,4 +1,10 @@
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00C896&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=00C896\&center=true\&vCenter=true\&width=700\&lines=Hi+%F0%9F%91%8B+I)'m+Venkatasivakumar;Python+Full+Stack+Developer;Generative+AI+Engineer;Building+AI+Agents+%26+RAG+Applications" alt="Animated Typing Banner" /> \</p>
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00C896&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Venkatasivakumar;Python+Full+Stack+Developer;Generative+AI+Engineer;Building+AI+Agents+%26+RAG+Applications" alt="Animated Typing Banner" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BVSK203&label=Profile%20Views&color=00C896&style=flat" alt="Profile Views" />
+</p>
 
 ### 🚀 Python Full Stack Developer | Generative AI Engineer
 
@@ -17,31 +23,17 @@ I build scalable backend applications, AI-powered solutions, and intelligent aut
 
 **Languages & Backend**
 
-
-
 `Python` `JavaScript` `Flask` `FastAPI` `REST APIs`
-
-
 
 **AI & Generative AI**
 
-
-
 `LangChain` `LangGraph` `MCP` `RAG` `LLMs` `Qdrant`
-
-
 
 **Frontend & Database**
 
-
-
 `React.js` `React Native` `MongoDB` `MySQL`
 
-
-
 **Tools**
-
-
 
 `Git` `GitHub` `Docker` `Linux`
 
@@ -61,6 +53,4 @@ I build scalable backend applications, AI-powered solutions, and intelligent aut
 
 ---
 
-⭐ *Building practical software solutions with Python and Generative AI.*\<p align="center">\
-&#x20; \<img src="https\://komarev.com/ghpvc/?username=BVSK203&label=Profile%20Views&color=00C896&style=flat" alt="Profile Views" />\
-\</p> 
+⭐ *Building practical software solutions with Python and Generative AI.*
